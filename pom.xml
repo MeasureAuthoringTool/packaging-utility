@@ -78,13 +78,13 @@
 		<dependency>
 			<groupId>tools.jackson.core</groupId>
 			<artifactId>jackson-core</artifactId>
-			<version>3.1.8</version>
+			<version>3.1.10</version>
 		</dependency>
 		<!-- override jackson-databind from 2.21.1 to 2.21.5 pulled in through hapi-fhir 8.10.0 due to critical vulns -->
 		<dependency>
 			<groupId>tools.jackson.core</groupId>
 			<artifactId>jackson-databind</artifactId>
-			<version>3.1.8</version>
+			<version>3.1.10</version>
 		</dependency>
 		<dependency>
 			<groupId>com.fasterxml.jackson.core</groupId>
